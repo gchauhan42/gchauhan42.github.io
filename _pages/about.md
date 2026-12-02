@@ -30,18 +30,17 @@ For complete list of publications : [Inspire-HEP](https://inspirehep.net/authors
 
 Research
 ======
-My current research primarily focuses on investigating beyond the standard model (BSM) neutrino physics especially using astrophysical probes. Top few interesting questions that keep me occupied : 
-* How do neutrinos get their masses i.e. what is the elusive neutrino mass mechanism ? Does it involve right-handed neutrinos ?
-* How to detect the electromagnetic properties of neutrinos ? 
-* How can we detect the Cosmic Neutrino Background ? Can we devise new techniques or improve older techniques for their direct detection ? Indirect detection through their effect on the astrophysical probes?
+My research focuses on neutrino properties and physics beyond the Standard Model, using stars, supernovae and terrestrial experiments as probes. I am interested in how particle interactions affect these astrophysical environments and what their observable signals can tell us about fundamental physics. Some of the questions that keep me occupied are: 
+* What can we learn about supernova neutrino emission and propagation by combining neutrino measurements with gamma-ray observations?
+* How do neutrino electromagnetic properties and new particle interactions change the evolution of stars? Can stellar observations reveal effects that are difficult to measure in the laboratory?
+* How can we detect the cosmic neutrino background? Can we develop new methods or improve existing approaches for direct detection? Could its effects on astrophysical systems provide an indirect probe?
 
-Some other interesting open problems that fascinate me :
-* What is the resolution for the short-baseline neutrino anomalies ? 
-* The known values of cosmological constant (CC) and Higgs mass lead to two most important problems in physics. Are these problems connected ? Do these point to missing fundamental ingredients in QFT ?
-* What is the microphysical nature of DM? Is it a fermion or a boson? Does physics at short-scales (like numerous galactic scaling laws) offer more hints on DM microphysics?
+My broader interests include the origin of neutrino masses, the nature of dark matter and the stability of the electroweak vacuum. I am also interested in the short-baseline neutrino anomalies and the fundamental questions raised by the cosmological constant and the electroweak scale.
 
 News
 ======
+* **Dec 2026**: 
+	- I spoke with Sanford Underground Research Facility about my experiences at CETUP*, the value of scientific collaboration and what motivates my work in physics. [(Read the article)](https://sanfordlab.org/news/cetup-extends-invitations-2027-workshop-surf)
 * **Oct 2026**: 
 	- Invited Talk at Texas A&M University, Mitchell Institute for HEPEC Seminar Series on *Supernova Gamma-Ray Echoes: From Neutrino Emission to New Physics*  
 	- Invited Talk at University of Wisconsin–Madison for Theory Seminar (High Energy/Cosmology) on *Prospects for Supernova Magnetometry with Neutrinos*  
